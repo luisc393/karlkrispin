@@ -1,0 +1,70 @@
+# FOTOS
+# Ninguna foto se publica hasta tener permiso del fotógrafo o del autor.
+# Para publicar una:
+#   1. Guarda el archivo en static/img/fotos/ (JPG, lado largo ~1600 px).
+#   2. Pon "archivo:" con su nombre y "publicar: true".
+#   3. Si es la foto principal del sitio, pon "principal: true" (solo una).
+# Crédito y pie de foto se muestran debajo de la imagen.
+
+- id: retrato-boulton-color
+  archivo:
+  publicar: false
+  principal: true
+  credito: Margarita Boulton (@mboultonphoto)
+  pie: { es: Karl Krispin, en: Karl Krispin, de: Karl Krispin }
+  origen: https://elnacional-uploads.nyc3.digitaloceanspaces.com/wp-content/uploads/2020/11/23221523/RETRATO-DE-KARL-KRISPIN-2-POR-MBOULTONPHOTO.jpg
+  permiso: Pedir a la fotógrafa (Instagram @mboultonphoto). Recomendada como foto principal.
+
+- id: retrato-boulton-bn
+  archivo:
+  publicar: false
+  credito: Margarita Boulton (@mboultonphoto)
+  pie: { es: Karl Krispin, en: Karl Krispin, de: Karl Krispin }
+  origen: https://cultura-urbana.com/wp-content/uploads/2021/02/RETRATO-DE-KARL-KRISPIN-2-POR-MBOULTONPHOTO-BN-e1698196120964.jpg
+  permiso: Pedir a la fotógrafa. Versión en blanco y negro, vertical.
+
+- id: retrato-boulton-hypermedia
+  archivo:
+  publicar: false
+  credito: Margarita Boulton
+  pie: { es: Karl Krispin, en: Karl Krispin, de: Karl Krispin }
+  origen: https://editorialhypermedia.com/wp-content/uploads/2020/10/Karl-Krispin_x_Margarita_Boulton_668-e1601122293371.jpg
+  permiso: Pedir a la fotógrafa.
+
+- id: retrato-corina-rodriguez
+  archivo:
+  publicar: false
+  credito: Corina Rodríguez
+  pie: { es: Karl Krispin, en: Karl Krispin, de: Karl Krispin }
+  origen: https://ficcionbreve.org/wp-content/uploads/2025/07/Karl-Krispin-por-Corina-Rodriguez-e1752011693558.png
+  permiso: Pedir a la fotógrafa.
+
+- id: presentacion-2025-a
+  archivo:
+  publicar: false
+  credito: "@yuls.visual"
+  pie:
+    es: Presentación de «La motocicleta de Kafka y otros ensayos», Asociación Cultural Humboldt, Caracas, 2025
+    en: Launch of «La motocicleta de Kafka y otros ensayos», Asociación Cultural Humboldt, Caracas, 2025
+    de: Vorstellung von «La motocicleta de Kafka y otros ensayos», Asociación Cultural Humboldt, Caracas, 2025
+  origen: http://correocultural.com/wp-content/uploads/2025/09/KARL-KRISPIN.-Foto-@yuls.visual-1.jpg
+  permiso: Pedir al fotógrafo (@yuls.visual).
+
+- id: presentacion-2025-b
+  archivo:
+  publicar: false
+  credito: "@yuls.visual"
+  pie:
+    es: Presentación de «La motocicleta de Kafka y otros ensayos», Caracas, 2025
+    en: Launch of «La motocicleta de Kafka y otros ensayos», Caracas, 2025
+    de: Vorstellung von «La motocicleta de Kafka y otros ensayos», Caracas, 2025
+  origen: http://correocultural.com/wp-content/uploads/2025/09/Karl-Krispin.-Foto-de-@yuls.visual-1-1024x683.jpg
+  permiso: Pedir al fotógrafo (@yuls.visual).
+
+- id: retrato-letralia-2025
+  archivo:
+  publicar: false
+  credito: Margarita Boulton / Prodavinci
+  pie: { es: Karl Krispin, en: Karl Krispin, de: Karl Krispin }
+  origen: https://letralia.com/wp-content/uploads/2025/04/krispin.jpg
+  permiso: Pedir a la fotógrafa y a Prodavinci.

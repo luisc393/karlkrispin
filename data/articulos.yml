@@ -1,0 +1,833 @@
+# ARTÍCULOS Y ENSAYOS
+# Para añadir uno, copia un bloque y cambia los datos. Orden: da igual, el sitio los ordena.
+#   medio:  nombre del periódico o revista
+#   fecha:  AAAA-MM-DD (si no se sabe, déjalo vacío: fecha: )
+#   url:    enlace al texto original
+#   titulo: en los tres idiomas (es, en, de)
+#   texto:  (opcional) nombre de la carpeta en /textos/ si el texto completo está publicado en el sitio
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/jacobo-bergareche-hasta-que-el-tedio-o-faulkner-los-separe/
+  titulo:
+    es: 'Jacobo Bergareche: hasta que el tedio (o Faulkner) los separe'
+    en: 'Jacobo Bergareche: Till Tedium (or Faulkner) Do Them Part'
+    de: 'Jacobo Bergareche: Bis dass die Langeweile (oder Faulkner) sie scheidet'
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/la-siempre-amenaza-del-verdor-terrible/
+  titulo:
+    es: La siempre amenaza del verdor terrible
+    en: The Ever-Present Threat of the Terrible Green
+    de: Die stete Drohung des schrecklichen Grüns
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/apostillas-imposibles-a-la-odisea/
+  titulo:
+    es: Apostillas imposibles a La odisea
+    en: Impossible Marginalia to the Odyssey
+    de: Unmögliche Randbemerkungen zur Odyssee
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/el-futuro-nos-necesita/
+  titulo:
+    es: ¿El futuro nos necesita?
+    en: Does the Future Need Us?
+    de: Braucht uns die Zukunft?
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/topicos-y-tropicos-de-henry-miller/
+  titulo:
+    es: Tópicos y trópicos de Henry Miller
+    en: Topics and Tropics of Henry Miller
+    de: Gemeinplätze und Wendekreise des Henry Miller
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/por-los-montes-y-chimeneas-de-galicia/
+  titulo:
+    es: Por los montes y chimeneas de Galicia
+    en: Over the Hills and Chimneys of Galicia
+    de: Über die Berge und Schornsteine Galiciens
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/harold-bloom-y-el-canon-occidental/
+  titulo:
+    es: Harold Bloom y el canon occidental
+    en: Harold Bloom and the Western Canon
+    de: Harold Bloom und der westliche Kanon
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/lo-que-hemos-comido/
+  titulo:
+    es: Lo que hemos comido
+    en: What We Have Eaten
+    de: Was wir gegessen haben
+- medio: Zenda
+  fecha: '2024-02-11'
+  url: https://www.zendalibros.com/salvar-el-fuego/
+  titulo:
+    es: Salvar el fuego
+    en: Saving the Fire
+    de: Das Feuer retten
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/politicamente-indeseable/
+  titulo:
+    es: Políticamente indeseable
+    en: Politically Undesirable
+    de: Politisch unerwünscht
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/la-motocicleta-de-kafka/
+  titulo:
+    es: La motocicleta de Kafka
+    en: Kafka's Motorcycle
+    de: Kafkas Motorrad
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/murakami-bajar-al-pozo-o-atravesar-el-espejo/
+  titulo:
+    es: 'Murakami: bajar al pozo o atravesar el espejo'
+    en: 'Murakami: Down the Well or Through the Looking-Glass'
+    de: 'Murakami: In den Brunnen hinab oder durch den Spiegel'
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/la-pasion-segun-axel-capriles/
+  titulo:
+    es: La pasión según Áxel Capriles
+    en: The Passion According to Áxel Capriles
+    de: Die Passion nach Áxel Capriles
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/eric-vuillard-con-la-historia-nos-hemos-topado/
+  titulo:
+    es: 'Éric Vuillard: con la historia nos hemos topado'
+    en: 'Éric Vuillard: We Have Run Into History'
+    de: 'Éric Vuillard: Mit der Geschichte sind wir zusammengestoßen'
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/ernest-hemingway-y-los-toros/
+  titulo:
+    es: Ernest Hemingway y los toros
+    en: Ernest Hemingway and the Bulls
+    de: Ernest Hemingway und die Stiere
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/umbral-yo-vengo-a-hablar-de-sus-libros/
+  titulo:
+    es: Umbral, yo vengo a hablar de sus libros
+    en: Umbral, I Have Come to Speak of His Books
+    de: Umbral, ich bin gekommen, um über seine Bücher zu sprechen
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/una-identifaz-para-adolfo-bioy-casares/
+  titulo:
+    es: Una identifaz para Adolfo Bioy Casares
+    en: An 'Identiface' for Adolfo Bioy Casares
+    de: Ein „Identigesicht“ für Adolfo Bioy Casares
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/el-otro-borges/
+  titulo:
+    es: El otro Borges
+    en: The Other Borges
+    de: Der andere Borges
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/la-felicidad-es-un-hecho-en-ruritania/
+  titulo:
+    es: La felicidad es un hecho en Ruritania
+    en: Happiness Is a Fact in Ruritania
+    de: Das Glück ist in Ruritanien eine Tatsache
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/hay-algo-podrido-en-ciudad-gotica/
+  titulo:
+    es: Hay algo podrido en Ciudad Gótica
+    en: Something Is Rotten in Gotham City
+    de: Etwas ist faul in Gotham City
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/lawrence-durrell-en-cuatro-alejandrias/
+  titulo:
+    es: Lawrence Durrell en cuatro Alejandrías
+    en: Lawrence Durrell in Four Alexandrias
+    de: Lawrence Durrell in vier Alexandrias
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/koestler-contra-el-infinito/
+  titulo:
+    es: Koestler contra el infinito
+    en: Koestler Against Infinity
+    de: Koestler gegen die Unendlichkeit
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/javier-goma-y-su-ejemplaridad-publica/
+  titulo:
+    es: Javier Gomá y su ejemplaridad pública
+    en: Javier Gomá and His Public Exemplarity
+    de: Javier Gomá und seine öffentliche Vorbildlichkeit
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/apostillas-a-proposito-de-albert-camus/
+  titulo:
+    es: Apostillas a propósito de Albert Camus
+    en: Notes on Albert Camus
+    de: Randbemerkungen zu Albert Camus
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/celebracion-de-cyril-connolly/
+  titulo:
+    es: Celebración de Cyril Connolly
+    en: In Celebration of Cyril Connolly
+    de: Zu Ehren von Cyril Connolly
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/coetzee-sin-piedad/
+  titulo:
+    es: Coetzee sin piedad
+    en: Coetzee Without Mercy
+    de: Coetzee ohne Gnade
+- medio: Zenda
+  fecha: null
+  url: https://www.zendalibros.com/la-conspiracion-de-paul-auster/
+  titulo:
+    es: La conspiración de Paul Auster
+    en: The Paul Auster Conspiracy
+    de: Die Verschwörung des Paul Auster
+- medio: El Nacional
+  fecha: '2023-12-25'
+  url: https://www.elnacional.com/columnas/2023/12/tregua-de-navidad/
+  titulo:
+    es: Tregua de Navidad
+    en: Christmas Truce
+    de: Weihnachtsfrieden
+- medio: El Nacional
+  fecha: '2021-11-07'
+  url: https://www.elnacional.com/columnas/2021/11/la-segunda-conjura-de-los-necios/
+  titulo:
+    es: La segunda conjura de los necios
+    en: The Second Confederacy of Dunces
+    de: Die zweite Verschwörung der Narren
+- medio: El Nacional
+  fecha: '2021-09-12'
+  url: https://www.elnacional.com/columnas/2021/09/bukele-y-las-visitadoras/
+  titulo:
+    es: Bukele y las visitadoras
+    en: Bukele and the Visitors
+    de: Bukele und die Besucherinnen
+- medio: El Nacional
+  fecha: '2021-08-29'
+  url: https://www.elnacional.com/columnas/2021/08/el-fracaso-de-occidente/
+  titulo:
+    es: El fracaso de Occidente
+    en: The Failure of the West
+    de: Das Scheitern des Westens
+- medio: El Nacional
+  fecha: '2021-08-15'
+  url: https://www.elnacional.com/columnas/2021/08/como-ser-un-irracional-con-exito/
+  titulo:
+    es: ¿Cómo ser un irracional con éxito?
+    en: How to Be Irrational and Succeed
+    de: Wie man erfolgreich irrational ist
+- medio: El Nacional
+  fecha: '2021-08-01'
+  url: https://www.elnacional.com/columnas/2021/08/mandar-a-darwin-a-las-duchas/
+  titulo:
+    es: ¿Mandar a Darwin a las duchas?
+    en: Sending Darwin to the Showers?
+    de: Darwin in die Kabine schicken?
+- medio: El Nacional
+  fecha: '2021-07-18'
+  url: https://www.elnacional.com/columnas/2021/07/la-arada-de-la-primavera/
+  titulo:
+    es: La arada de la primavera
+    en: The Ploughing of Spring
+    de: Das Pflügen des Frühlings
+- medio: El Nacional
+  fecha: '2021-07-04'
+  url: https://www.elnacional.com/columnas/2021/07/el-destino-de-la-lengua/
+  titulo:
+    es: El destino de la lengua
+    en: The Fate of Language
+    de: Das Schicksal der Sprache
+- medio: El Nacional
+  fecha: '2021-06-20'
+  url: https://www.elnacional.com/columnas/2021/06/memorial-fragmentario-de-la-guerra-fria/
+  titulo:
+    es: Memorial fragmentario de la Guerra Fría
+    en: A Fragmentary Memorial of the Cold War
+    de: Bruchstückhaftes Denkmal des Kalten Krieges
+- medio: El Nacional
+  fecha: '2021-06-06'
+  url: https://www.elnacional.com/columnas/2021/06/las-chancletas-negras-de-garcia-marquez/
+  titulo:
+    es: Las chancletas negras de García Márquez
+    en: García Márquez's Black Flip-Flops
+    de: Die schwarzen Badelatschen von García Márquez
+- medio: El Nacional
+  fecha: '2021-05-23'
+  url: https://www.elnacional.com/columnas/2021/05/indiana-jones-estuvo-en-venezuela/
+  titulo:
+    es: Indiana Jones estuvo en Venezuela
+    en: Indiana Jones Was in Venezuela
+    de: Indiana Jones war in Venezuela
+- medio: El Nacional
+  fecha: '2021-05-09'
+  url: https://www.elnacional.com/columnas/2021/05/la-lengua-como-destino/
+  titulo:
+    es: La lengua como destino
+    en: Language as Destiny
+    de: Die Sprache als Schicksal
+- medio: El Nacional
+  fecha: '2021-04-25'
+  url: https://www.elnacional.com/columnas/2021/04/el-camarada-stalin-en-la-calle-de-alcala/
+  titulo:
+    es: El camarada Stalin en la calle de Alcalá
+    en: Comrade Stalin on the Calle de Alcalá
+    de: Genosse Stalin in der Calle de Alcalá
+- medio: El Nacional
+  fecha: '2021-04-11'
+  url: https://www.elnacional.com/columnas/2021/04/el-disco-es-cultura/
+  titulo:
+    es: El disco es cultura
+    en: Records Are Culture
+    de: Die Schallplatte ist Kultur
+- medio: El Nacional
+  fecha: '2021-03-28'
+  url: https://www.elnacional.com/columnas/2021/03/la-vida-es-un-monton-de-libros/
+  titulo:
+    es: La vida es un montón de libros
+    en: Life Is a Pile of Books
+    de: Das Leben ist ein Stapel Bücher
+- medio: El Nacional
+  fecha: '2021-03-14'
+  url: https://www.elnacional.com/columnas/2021/03/una-yanqui-en-la-corte-del-rey-arturo/
+  titulo:
+    es: Una yanqui en la corte del rey Arturo
+    en: A Yankee Woman in King Arthur's Court
+    de: Eine Yankee-Frau am Hofe des König Artus
+- medio: El Nacional
+  fecha: '2020-11-29'
+  url: https://www.elnacional.com/columnas/2020/11/se-fue-el-pelusa/
+  titulo:
+    es: Se fue el Pelusa
+    en: Farewell to El Pelusa
+    de: El Pelusa ist gegangen
+- medio: El Nacional
+  fecha: '2020-11-22'
+  url: https://www.elnacional.com/columnas/2020/11/gambito-de-dama/
+  titulo:
+    es: Gambito de dama
+    en: The Queen's Gambit
+    de: Das Damengambit
+- medio: El Nacional
+  fecha: '2020-11-15'
+  url: https://www.elnacional.com/columnas/2020/11/querer-a-caracas-inocente-palacios/
+  titulo:
+    es: 'Querer a Caracas: Inocente Palacios'
+    en: 'Loving Caracas: Inocente Palacios'
+    de: 'Caracas lieben: Inocente Palacios'
+- medio: El Nacional
+  fecha: '2020-11-08'
+  url: https://www.elnacional.com/columnas/2020/11/se-solicita-encuestadora-de-buena-presencia/
+  titulo:
+    es: Se solicita encuestadora de buena presencia
+    en: 'Wanted: Pollster of Good Appearance'
+    de: 'Gesucht: Meinungsforscherin mit gepflegtem Äußeren'
+- medio: El Nacional
+  fecha: '2020-11-01'
+  url: https://www.elnacional.com/columnas/2020/11/caracas-espantosa/
+  titulo:
+    es: ¿Caracas espantosa?
+    en: Dreadful Caracas?
+    de: Schreckliches Caracas?
+- medio: El Nacional
+  fecha: '2020-10-25'
+  url: https://www.elnacional.com/columnas/2020/10/lo-mio-es-el-kindle/
+  titulo:
+    es: Lo mío es el Kindle
+    en: The Kindle Is My Thing
+    de: Mein Ding ist der Kindle
+- medio: El Nacional
+  fecha: '2020-10-18'
+  url: https://www.elnacional.com/columnas/2020/10/mas-alla-de-la-perla/
+  titulo:
+    es: Más allá de La Perla
+    en: Beyond La Perla
+    de: Jenseits von La Perla
+- medio: ViceVersa Magazine
+  fecha: '2019-02-04'
+  url: https://www.viceversa-mag.com/migrantes-somos-todos/
+  titulo:
+    es: Migrantes somos todos
+    en: We Are All Migrants
+    de: Wir sind alle Migranten
+- medio: ViceVersa Magazine
+  fecha: '2019-01-21'
+  url: https://www.viceversa-mag.com/roma-alfonso-cuaron/
+  titulo:
+    es: Roma
+    en: Roma
+    de: Roma
+- medio: ViceVersa Magazine
+  fecha: '2018-12-03'
+  url: https://www.viceversa-mag.com/libertad-y-mas-libertad/
+  titulo:
+    es: Libertad y más libertad
+    en: Freedom and More Freedom
+    de: Freiheit und noch mehr Freiheit
+- medio: ViceVersa Magazine
+  fecha: '2018-11-19'
+  url: https://www.viceversa-mag.com/cien-anos-mas-tarde/
+  titulo:
+    es: Cien años más tarde
+    en: A Hundred Years Later
+    de: Hundert Jahre später
+- medio: ViceVersa Magazine
+  fecha: '2018-11-05'
+  url: https://www.viceversa-mag.com/jack-el-destripador-viene-con-la-tunica/
+  titulo:
+    es: Jack el destripador viene con la túnica
+    en: Jack the Ripper Comes in a Tunic
+    de: Jack the Ripper kommt in der Tunika
+- medio: ViceVersa Magazine
+  fecha: '2018-10-22'
+  url: https://www.viceversa-mag.com/la-cuchilla-de-banksy/
+  titulo:
+    es: La cuchilla de Banksy
+    en: Banksy's Blade
+    de: Banksys Klinge
+- medio: ViceVersa Magazine
+  fecha: '2018-10-08'
+  url: https://www.viceversa-mag.com/felicidad-en-construccion/
+  titulo:
+    es: ¿Felicidad en construcción?
+    en: Happiness Under Construction?
+    de: Glück im Bau?
+- medio: ViceVersa Magazine
+  fecha: '2018-09-24'
+  url: https://www.viceversa-mag.com/reinventar-el-liberalismo/
+  titulo:
+    es: Reinventar el liberalismo
+    en: Reinventing Liberalism
+    de: Den Liberalismus neu erfinden
+- medio: ViceVersa Magazine
+  fecha: '2018-09-10'
+  url: https://www.viceversa-mag.com/ortega/
+  titulo:
+    es: Ortega
+    en: Ortega
+    de: Ortega
+- medio: ViceVersa Magazine
+  fecha: '2018-08-27'
+  url: https://www.viceversa-mag.com/viernes-rojo/
+  titulo:
+    es: Viernes rojo
+    en: Red Friday
+    de: Roter Freitag
+- medio: ViceVersa Magazine
+  fecha: '2018-08-13'
+  url: https://www.viceversa-mag.com/google-y-los-tiranos/
+  titulo:
+    es: Google y los tiranos
+    en: Google and the Tyrants
+    de: Google und die Tyrannen
+- medio: ViceVersa Magazine
+  fecha: '2018-07-30'
+  url: https://www.viceversa-mag.com/entonces-no-votamos-mas-nunca/
+  titulo:
+    es: Entonces, ¿no votamos más nunca?
+    en: So We Never Vote Again?
+    de: Also wählen wir nie wieder?
+- medio: ViceVersa Magazine
+  fecha: '2018-07-16'
+  url: https://www.viceversa-mag.com/me-importa-un-bledo-tu-opinion/
+  titulo:
+    es: Me importa un bledo tu opinión
+    en: I Don't Give a Damn About Your Opinion
+    de: Deine Meinung ist mir völlig egal
+- medio: ViceVersa Magazine
+  fecha: '2018-07-02'
+  url: https://www.viceversa-mag.com/venezuela-fuera-de-venezuela/
+  titulo:
+    es: Venezuela fuera de Venezuela
+    en: Venezuela Outside Venezuela
+    de: Venezuela außerhalb Venezuelas
+- medio: ViceVersa Magazine
+  fecha: '2018-06-18'
+  url: https://www.viceversa-mag.com/gracias-mariano-rajoy/
+  titulo:
+    es: Gracias Mariano Rajoy
+    en: Thank You, Mariano Rajoy
+    de: Danke, Mariano Rajoy
+- medio: ViceVersa Magazine
+  fecha: '2018-06-04'
+  url: https://www.viceversa-mag.com/la-puerta-que-se-cierra/
+  titulo:
+    es: La puerta que se cierra
+    en: The Closing Door
+    de: Die Tür, die sich schließt
+- medio: ViceVersa Magazine
+  fecha: '2018-05-21'
+  url: https://www.viceversa-mag.com/trump-y-el-futuro/
+  titulo:
+    es: Trump y el futuro
+    en: Trump and the Future
+    de: Trump und die Zukunft
+- medio: ViceVersa Magazine
+  fecha: '2018-05-07'
+  url: https://www.viceversa-mag.com/el-sexo-de-dios/
+  titulo:
+    es: El sexo de Dios
+    en: The Sex of God
+    de: Das Geschlecht Gottes
+- medio: ViceVersa Magazine
+  fecha: '2018-04-23'
+  url: https://www.viceversa-mag.com/memorias-y-desmemorias/
+  titulo:
+    es: Memorias y desmemorias
+    en: Memories and Forgettings
+    de: Erinnerungen und Vergessen
+- medio: ViceVersa Magazine
+  fecha: '2018-04-09'
+  url: https://www.viceversa-mag.com/cap-y-el-sistema/
+  titulo:
+    es: CAP y el «Sistema»
+    en: CAP and the 'System'
+    de: CAP und das „System“
+- medio: ViceVersa Magazine
+  fecha: '2018-03-26'
+  url: https://www.viceversa-mag.com/zar-todos-los-zares/
+  titulo:
+    es: El zar de todos los zares
+    en: The Tsar of All Tsars
+    de: Der Zar aller Zaren
+- medio: ViceVersa Magazine
+  fecha: '2018-03-12'
+  url: https://www.viceversa-mag.com/los-titanes-eternos/
+  titulo:
+    es: Los titanes eternos
+    en: The Eternal Titans
+    de: Die ewigen Titanen
+- medio: ViceVersa Magazine
+  fecha: '2018-02-26'
+  url: https://www.viceversa-mag.com/angel-bernardo-viso/
+  titulo:
+    es: Ángel Bernardo Viso
+    en: Ángel Bernardo Viso
+    de: Ángel Bernardo Viso
+- medio: ViceVersa Magazine
+  fecha: '2018-02-12'
+  url: https://www.viceversa-mag.com/reloj-lord-bates/
+  titulo:
+    es: El reloj de Lord Bates
+    en: Lord Bates's Watch
+    de: Lord Bates' Uhr
+- medio: ViceVersa Magazine
+  fecha: '2018-01-29'
+  url: https://www.viceversa-mag.com/catherine-deneuve-la-seduccion/
+  titulo:
+    es: Catherine Deneuve y la seducción
+    en: Catherine Deneuve and Seduction
+    de: Catherine Deneuve und die Verführung
+- medio: ViceVersa Magazine
+  fecha: '2018-01-15'
+  url: https://www.viceversa-mag.com/ano-del-cambio/
+  titulo:
+    es: El año del cambio
+    en: The Year of Change
+    de: Das Jahr des Wandels
+- medio: ViceVersa Magazine
+  fecha: '2017-12-28'
+  url: https://www.viceversa-mag.com/tarjeta-de-navidad/
+  titulo:
+    es: Tarjeta de Navidad
+    en: Christmas Card
+    de: Weihnachtskarte
+- medio: ViceVersa Magazine
+  fecha: '2017-12-18'
+  url: https://www.viceversa-mag.com/putin-eterno/
+  titulo:
+    es: Putin eterno
+    en: Eternal Putin
+    de: Der ewige Putin
+- medio: ViceVersa Magazine
+  fecha: '2017-12-04'
+  url: https://www.viceversa-mag.com/salvador-del-mundo/
+  titulo:
+    es: El salvador del mundo
+    en: The Saviour of the World
+    de: Der Retter der Welt
+- medio: ViceVersa Magazine
+  fecha: '2017-11-20'
+  url: https://www.viceversa-mag.com/colchonetas-ritz-carlton/
+  titulo:
+    es: Colchonetas en el Ritz-Carlton
+    en: Mattresses at the Ritz-Carlton
+    de: Matratzen im Ritz-Carlton
+- medio: ViceVersa Magazine
+  fecha: '2017-11-06'
+  url: https://www.viceversa-mag.com/la-segunda-rebelion-los-naufragos/
+  titulo:
+    es: La segunda rebelión de los náufragos
+    en: The Second Revolt of the Castaways
+    de: Die zweite Rebellion der Schiffbrüchigen
+- medio: ViceVersa Magazine
+  fecha: '2017-10-09'
+  url: https://www.viceversa-mag.com/espana-invertebrada/
+  titulo:
+    es: España invertebrada
+    en: Invertebrate Spain
+    de: Das wirbellose Spanien
+- medio: ViceVersa Magazine
+  fecha: '2017-09-25'
+  url: https://www.viceversa-mag.com/exclusivo-corte-pelo-del-dictador/
+  titulo:
+    es: El exclusivo corte de pelo del dictador
+    en: The Dictator's Exclusive Haircut
+    de: Der exklusive Haarschnitt des Diktators
+- medio: ViceVersa Magazine
+  fecha: '2017-09-11'
+  url: https://www.viceversa-mag.com/monumentos-sobre-monumentos/
+  titulo:
+    es: Monumentos sobre monumentos
+    en: Monuments upon Monuments
+    de: Denkmäler über Denkmäler
+- medio: ViceVersa Magazine
+  fecha: '2017-08-28'
+  url: https://www.viceversa-mag.com/los-enemigos-occidente/
+  titulo:
+    es: Los enemigos de Occidente
+    en: The Enemies of the West
+    de: Die Feinde des Westens
+- medio: ViceVersa Magazine
+  fecha: '2017-08-14'
+  url: https://www.viceversa-mag.com/cuando-los-rojos-acusan/
+  titulo:
+    es: Cuando los rojos acusan
+    en: When the Reds Accuse
+    de: Wenn die Roten anklagen
+- medio: ViceVersa Magazine
+  fecha: '2017-07-17'
+  url: https://www.viceversa-mag.com/arrivederci-jorge/
+  titulo:
+    es: Arrivederci Jorge
+    en: Arrivederci Jorge
+    de: Arrivederci Jorge
+- medio: ViceVersa Magazine
+  fecha: '2017-07-03'
+  url: https://www.viceversa-mag.com/sobre-la-derecha/
+  titulo:
+    es: Sobre la derecha
+    en: On the Right
+    de: Über die Rechte
+- medio: ViceVersa Magazine
+  fecha: '2017-06-19'
+  url: https://www.viceversa-mag.com/santas-malas-noticias-batman/
+  titulo:
+    es: ¡Santas malas noticias Batman!
+    en: Holy Bad News, Batman!
+    de: Heilige schlechte Nachrichten, Batman!
+- medio: ViceVersa Magazine
+  fecha: '2017-06-05'
+  url: https://www.viceversa-mag.com/la-union-civica/
+  titulo:
+    es: La unión es cívica
+    en: Union Is Civic
+    de: Einheit ist bürgerlich
+- medio: ViceVersa Magazine
+  fecha: '2017-05-22'
+  url: https://www.viceversa-mag.com/constituyeme-una-vaqueros/
+  titulo:
+    es: Constitúyeme una de vaqueros
+    en: Constitute Me a Western
+    de: Verfass mir einen Western
+- medio: ViceVersa Magazine
+  fecha: '2017-05-08'
+  url: https://www.viceversa-mag.com/veneno-marca-le-pen/
+  titulo:
+    es: Veneno marca Le Pen
+    en: Le Pen Brand Poison
+    de: Gift der Marke Le Pen
+- medio: ViceVersa Magazine
+  fecha: '2017-04-24'
+  url: https://www.viceversa-mag.com/anatomia-del-tirano/
+  titulo:
+    es: Anatomía del tirano
+    en: Anatomy of the Tyrant
+    de: Anatomie des Tyrannen
+- medio: ViceVersa Magazine
+  fecha: '2017-04-10'
+  url: https://www.viceversa-mag.com/de-hamlet-a-cantinflas/
+  titulo:
+    es: De Hamlet a Cantinflas
+    en: From Hamlet to Cantinflas
+    de: Von Hamlet zu Cantinflas
+- medio: ViceVersa Magazine
+  fecha: '2017-03-27'
+  url: https://www.viceversa-mag.com/habito-unos-libros/
+  titulo:
+    es: El hábito de unos libros
+    en: The Habit of Some Books
+    de: Die Gewohnheit gewisser Bücher
+- medio: ViceVersa Magazine
+  fecha: '2017-03-06'
+  url: https://www.viceversa-mag.com/entre-gustos-y-colores/
+  titulo:
+    es: Entre gustos y colores
+    en: A Matter of Taste
+    de: Über Geschmack lässt sich streiten
+- medio: ViceVersa Magazine
+  fecha: '2017-02-20'
+  url: https://www.viceversa-mag.com/entre-heroes-y-tumbas/
+  titulo:
+    es: Entre héroes y tumbas
+    en: Between Heroes and Tombs
+    de: Zwischen Helden und Gräbern
+- medio: ViceVersa Magazine
+  fecha: '2017-02-06'
+  url: https://www.viceversa-mag.com/putin-y-sus-hijos/
+  titulo:
+    es: Putin y sus hijos
+    en: Putin and His Children
+    de: Putin und seine Kinder
+- medio: ViceVersa Magazine
+  fecha: '2017-01-23'
+  url: https://www.viceversa-mag.com/malvados-o-estupidos/
+  titulo:
+    es: ¿Malvados o estúpidos?
+    en: Wicked or Stupid?
+    de: Böse oder dumm?
+- medio: ViceVersa Magazine
+  fecha: '2016-12-12'
+  url: https://www.viceversa-mag.com/solo-capitalismo-salva/
+  titulo:
+    es: Sólo el capitalismo salva
+    en: Only Capitalism Saves
+    de: Nur der Kapitalismus rettet
+- medio: ViceVersa Magazine
+  fecha: '2016-11-28'
+  url: https://www.viceversa-mag.com/ni-arepas-ni-tequenos/
+  titulo:
+    es: Ni arepas ni tequeños
+    en: Neither Arepas nor Tequeños
+    de: Weder Arepas noch Tequeños
+- medio: ViceVersa Magazine
+  fecha: '2016-11-14'
+  url: https://www.viceversa-mag.com/redes-te-veas/
+  titulo:
+    es: Entre redes te veas
+    en: Caught in the Net
+    de: Im Netz gefangen
+- medio: ViceVersa Magazine
+  fecha: '2016-10-31'
+  url: https://www.viceversa-mag.com/cisneros-en-el-moma/
+  titulo:
+    es: Cisneros en el MoMA
+    en: Cisneros at MoMA
+    de: Cisneros im MoMA
+- medio: ViceVersa Magazine
+  fecha: '2016-10-17'
+  url: https://www.viceversa-mag.com/cuando-los-santos-se-visten-diablos/
+  titulo:
+    es: Cuando los santos se visten de diablos
+    en: When Saints Dress as Devils
+    de: Wenn Heilige sich als Teufel verkleiden
+- medio: ViceVersa Magazine
+  fecha: '2016-10-03'
+  url: https://www.viceversa-mag.com/malestar-la-felicidad/
+  titulo:
+    es: Tengo un malestar en la felicidad
+    en: I Have a Discontent in Happiness
+    de: Ich habe ein Unbehagen im Glück
+- medio: ViceVersa Magazine
+  fecha: '2016-09-19'
+  url: https://www.viceversa-mag.com/kriptonita-trump/
+  titulo:
+    es: Kriptonita Trump
+    en: Kryptonite Trump
+    de: Kryptonit Trump
+- medio: ViceVersa Magazine
+  fecha: '2016-09-05'
+  url: https://www.viceversa-mag.com/24-horas-sin-internet/
+  titulo:
+    es: 24 horas sin Internet
+    en: 24 Hours Without the Internet
+    de: 24 Stunden ohne Internet
+- medio: ViceVersa Magazine
+  fecha: '2016-08-08'
+  url: https://www.viceversa-mag.com/kunta-kinte-los-errores-tipeo/
+  titulo:
+    es: Kunta Kinte y los errores de tipeo
+    en: Kunta Kinte and the Typos
+    de: Kunta Kinte und die Tippfehler
+- medio: ViceVersa Magazine
+  fecha: '2016-07-25'
+  url: https://www.viceversa-mag.com/el-sultan-a-sus-anchas/
+  titulo:
+    es: El sultán a sus anchas
+    en: The Sultan at His Ease
+    de: Der Sultan nach Belieben
+- medio: ViceVersa Magazine
+  fecha: '2016-06-27'
+  url: https://www.viceversa-mag.com/tengo-un-malestar-en-el-lenguaje/
+  titulo:
+    es: Tengo un malestar en el lenguaje
+    en: I Have a Discontent in Language
+    de: Ich habe ein Unbehagen in der Sprache
+- medio: Prodavinci
+  fecha: '2012-10-15'
+  url: https://historico.prodavinci.com/2012/10/15/actualidad/20-austriacos-en-venezuela-por-karl-krispin/
+  titulo:
+    es: 20 austriacos en Venezuela (presentación del libro de María Cristina Silva-Díaz)
+    en: Twenty Austrians in Venezuela (presentation of María Cristina Silva-Díaz's book)
+    de: Zwanzig Österreicher in Venezuela (Vorstellung des Buches von María Cristina Silva-Díaz)
+- medio: Fundación Pedro Grases
+  fecha: null
+  url: https://fundacionpedrograses.com/texto-haciendo-las-americas-con-pedro-grases/
+  titulo:
+    es: Haciendo las Américas con Pedro Grases
+    en: Making the Americas with Pedro Grases
+    de: Amerika machen mit Pedro Grases
+- medio: Ficción Breve Venezolana
+  fecha: null
+  url: https://ficcionbreve.org/ve-a-comprar-cigarrillos-y-desaparece/
+  titulo:
+    es: Ve a comprar cigarrillos y desaparece (extracto de la novela)
+    en: Go Buy Cigarettes and Disappear (excerpt from the novel)
+    de: Geh Zigaretten kaufen und verschwinde (Auszug aus dem Roman)
+- medio: Ficción Breve Venezolana
+  fecha: null
+  url: https://ficcionbreve.org/candado/
+  titulo:
+    es: Candado (cuento)
+    en: Padlock (short story)
+    de: Vorhängeschloss (Erzählung)
+- medio: La Patilla
+  fecha: '2015-01-22'
+  url: https://lapatilla.com/2015/01/22/karl-krispin-se-solicitan-politicos/
+  titulo:
+    es: Se solicitan políticos
+    en: Politicians Wanted
+    de: Politiker gesucht
+- medio: La Patilla
+  fecha: '2016-01-05'
+  url: https://lapatilla.com/2016/01/05/karl-krispin-tengo-un-aleph-en-el-bolsillo/
+  titulo:
+    es: Tengo un Aleph en el bolsillo
+    en: I Have an Aleph in My Pocket
+    de: Ich habe ein Aleph in der Tasche
+- medio: La Patilla
+  fecha: '2017-12-26'
+  url: https://www.lapatilla.com/2017/12/26/karl-krispin-tarjeta-de-navidad/
+  titulo:
+    es: Tarjeta de Navidad
+    en: Christmas Card
+    de: Weihnachtskarte
+- medio: La Patilla
+  fecha: '2020-10-07'
+  url: https://lapatilla.com/2020/10/07/karl-krispin-el-arte-es-la-propuesta-afirmativa-ante-el-hundimiento/
+  titulo:
+    es: El arte es la propuesta afirmativa ante el hundimiento
+    en: Art Is the Affirmative Answer to Collapse
+    de: Die Kunst ist die bejahende Antwort auf den Untergang

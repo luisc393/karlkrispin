@@ -1,0 +1,148 @@
+# LIBROS
+# Para añadir uno, copia un bloque. Campos:
+#   slug:      identificador sin espacios ni tildes (sirve para el nombre de la portada)
+#   genero:    novela | ensayo | historia | minicuento | testimonio | compilacion
+#   portada:   (opcional) nombre del archivo en static/img/portadas/ (ej. motocicleta-kafka.jpg)
+#   sinopsis:  en es, en, de (opcional; si falta, solo se muestra la ficha)
+#   destacado: true para que salga en la portada del sitio
+#   enlace:    (opcional) dónde comprarlo o leer más
+
+- slug: motocicleta-kafka
+  titulo: La motocicleta de Kafka y otros ensayos
+  genero: ensayo
+  editorial: Editorial Eclepsidra
+  anio: 2025
+  destacado: true
+  sinopsis:
+    es: Ensayos literarios presentados el 25 de septiembre de 2025 en la Asociación Cultural Humboldt de Caracas, con palabras de Andrea Rondón y Carolina Guerrero. La contratapa es de Norberto José Olivar.
+    en: Literary essays launched on 25 September 2025 at the Asociación Cultural Humboldt in Caracas, introduced by Andrea Rondón and Carolina Guerrero, with a back-cover text by Norberto José Olivar.
+    de: Literarische Essays, vorgestellt am 25. September 2025 in der Asociación Cultural Humboldt in Caracas durch Andrea Rondón und Carolina Guerrero; der Klappentext stammt von Norberto José Olivar.
+
+- slug: cochinos-voladores
+  titulo: "Los cochinos voladores. Ensayos de mesa y sobremesa"
+  genero: ensayo
+  editorial: Luis Felipe Capriles Editor
+  anio: 2025
+  destacado: true
+  sinopsis:
+    es: Ensayos sobre la mesa y la sobremesa, nacidos de la columna que el autor mantuvo en la revista Cocina y Vino. La gastronomía como pretexto para la memoria, la cultura y el buen conversar.
+    en: Essays on the table and the lingering conversation that follows a meal, born from the author's column in the magazine Cocina y Vino. Food as a pretext for memory, culture and good conversation.
+    de: Essays über Tafel und Tischgespräch, hervorgegangen aus der Kolumne des Autors in der Zeitschrift Cocina y Vino. Die Kulinarik als Anlass für Erinnerung, Kultur und gute Unterhaltung.
+
+- slug: montana-magica
+  titulo: "¿Es posible leer «La montaña mágica» en nuestros días?"
+  genero: ensayo
+  editorial: Oscar Todtmann Editores
+  anio: 2020
+  destacado: true
+  sinopsis:
+    es: Ensayos sobre autores y libros de la predilección del autor, con prólogo del filósofo español Javier Gomá Lanzón.
+    en: Essays on the authors and books closest to the writer's heart, with a foreword by the Spanish philosopher Javier Gomá Lanzón.
+    de: Essays über Autoren und Bücher, die dem Verfasser besonders am Herzen liegen, mit einem Vorwort des spanischen Philosophen Javier Gomá Lanzón.
+
+- slug: ve-a-comprar-cigarrillos
+  titulo: Ve a comprar cigarrillos y desaparece
+  genero: novela
+  editorial: Hypermedia Ediciones
+  anio: 2020
+  destacado: true
+  sinopsis:
+    es: Con la crisis venezolana de nuestros días como telón de fondo, la novela narra la crisis matrimonial de María Silvia y Esteban, atrapados en el dilema de estar y no estar.
+    en: Set against the backdrop of Venezuela's present-day crisis, the novel follows the marital crisis of María Silvia and Esteban, caught in the dilemma of being and not being there.
+    de: Vor dem Hintergrund der heutigen venezolanischen Krise erzählt der Roman von der Ehekrise zwischen María Silvia und Esteban, gefangen im Zwiespalt zwischen Dasein und Nicht-Dasein.
+  enlace: https://editorialhypermedia.com/autores/karl-krispin/
+
+- slug: conferencias-americanas
+  titulo: "Conferencias americanas. Autores de los Estados Unidos por escritores venezolanos"
+  genero: compilacion
+  editorial: Oscar Todtmann Editores
+  anio: 2023
+  sinopsis:
+    es: Recoge el ciclo de conferencias que Karl Krispin concibió y dirigió en el Centro Venezolano Americano entre 2021 y 2022, en el que escritores venezolanos leen a los grandes autores de los Estados Unidos.
+    en: Collects the lecture series Karl Krispin conceived and directed at the Centro Venezolano Americano in 2021 and 2022, in which Venezuelan writers read the great authors of the United States.
+    de: Versammelt die Vortragsreihe, die Karl Krispin 2021 und 2022 am Centro Venezolano Americano konzipierte und leitete; venezolanische Schriftsteller lesen die großen Autoren der Vereinigten Staaten.
+
+- slug: bush-playa-parguito
+  titulo: "Bush en Playa Parguito. Artículos de una década perdida"
+  genero: ensayo
+  editorial: Pila 21
+  anio: 2018
+  sinopsis:
+    es: Artículos de opinión reunidos bajo el signo de lo que el autor llama una década perdida.
+    en: Opinion columns gathered under the sign of what the author calls a lost decade.
+    de: Meinungsartikel, versammelt im Zeichen dessen, was der Autor ein verlorenes Jahrzehnt nennt.
+
+- slug: 200-breves
+  titulo: 200 breves
+  genero: minicuento
+  editorial: Oscar Todtmann Editores
+  anio: 2015
+
+- slug: advertencia-norton
+  titulo: La advertencia del ciudadano Norton
+  genero: novela
+  editorial: Editorial Alfa
+  anio: 2010
+
+- slug: lecturas-deslecturas
+  titulo: Lecturas y deslecturas
+  genero: ensayo
+  editorial: Universidad Metropolitana
+  anio: 2009
+
+- slug: alemania-venezuela
+  titulo: "Alemania y Venezuela. 20 testimonios"
+  genero: testimonio
+  editorial: Fundación para la Cultura Urbana
+  anio: 2005
+
+- slug: urbe-al-cuello
+  titulo: Con la urbe al cuello
+  genero: novela
+  editorial: Alfaguara
+  anio: 2005
+  nota:
+    es: Reeditada por Sudaquia (2012).
+    en: Reissued by Sudaquia (2012).
+    de: Neuauflage bei Sudaquia (2012).
+
+- slug: ciento-breve
+  titulo: Ciento breve
+  genero: minicuento
+  editorial: Fundación para la Cultura Urbana
+  anio: 2004
+
+- slug: camino-humores
+  titulo: Camino de humores
+  genero: ensayo
+  editorial: Fundarte
+  anio: 1998
+
+- slug: golpe-de-estado
+  titulo: "Golpe de Estado. Venezuela 1945-1948"
+  genero: historia
+  editorial: Editorial Panapo
+  anio: 1994
+
+- slug: viernes-nueve
+  titulo: Viernes a eso de las nueve
+  genero: novela
+  editorial: Fuentes Editores
+  anio: 1992
+  nota:
+    es: Primera novela del autor.
+    en: The author's first novel.
+    de: Der erste Roman des Autors.
+
+- slug: revolucion-libertadora
+  titulo: La Revolución Libertadora
+  genero: historia
+  editorial: Banco de Venezuela
+  anio: 1990
+
+# PENDIENTES DE CONFIRMAR CON EL AUTOR (no se publican hasta quitar el '#'):
+# - Herencias y parentelas: el viaje de lo alemán en Venezuela (2019)
+# - Uslar y lo alemán (2012)
+# - 75 años de amistad y cultura: Centro Venezolano Americano 1941-2016 (2016)
+# - El General canadiense John Robertson: un prócer de la independencia venezolana (2001)
+# - Reediciones de 2026 en ABediciones de "Con la urbe al cuello" y "La advertencia del ciudadano Norton"

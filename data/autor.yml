@@ -1,0 +1,101 @@
+# EL AUTOR: textos de presentación y biografía en los tres idiomas.
+# Cada párrafo es un elemento de la lista (empieza con "- ").
+
+nombre: Karl Krispin
+
+lema:
+  es: Narrador, ensayista e historiador
+  en: Novelist, essayist and historian
+  de: Erzähler, Essayist und Historiker
+
+presentacion:
+  es: Karl Krispin (Caracas, 1960) es una de las voces más versátiles de las letras venezolanas contemporáneas. Novelista, ensayista e historiador, ha hecho de la lectura una forma de vida y de la columna periodística un género literario.
+  en: Karl Krispin (Caracas, 1960) is one of the most versatile voices in contemporary Venezuelan letters. Novelist, essayist and historian, he has made reading a way of life and the newspaper column a literary genre.
+  de: Karl Krispin (Caracas, 1960) ist eine der vielseitigsten Stimmen der zeitgenössischen venezolanischen Literatur. Als Romancier, Essayist und Historiker hat er das Lesen zur Lebensform und die Zeitungskolumne zur literarischen Gattung gemacht.
+
+cita:
+  texto:
+    es: Desde muy niño supe que quería ser escritor.
+    en: Ever since I was a small child I knew I wanted to be a writer.
+    de: Schon als kleines Kind wusste ich, dass ich Schriftsteller werden wollte.
+  fuente: El Rotativo, Universidad CEU Cardenal Herrera, 2021
+
+biografia:
+  es:
+    - Karl Krispin nació en Caracas en 1960. Se formó en el Colegio Humboldt de Caracas, la escuela alemana de la ciudad, y en el Colegio San Pablo-CEU de Madrid, una doble raíz, germánica e hispánica, que atraviesa toda su obra. Se licenció en la Escuela de Letras de la Universidad Católica Andrés Bello, obtuvo una maestría en Ciencias Políticas en Tulane University, en Nueva Orleans, y realizó estudios de doctorado en Historia en la UCAB.
+    - Su primera novela, «Viernes a eso de las nueve», apareció en 1992. Le siguieron «Con la urbe al cuello» (Alfaguara, 2005), «La advertencia del ciudadano Norton» (2010) y «Ve a comprar cigarrillos y desaparece» (Hypermedia, 2020), en la que la Venezuela de estos años sirve de telón de fondo a la intimidad de una pareja. Cultiva además la forma breve, con «Ciento breve» (2004) y «200 breves» (2015), y en 1997 recibió la Mención Especial del Concurso Anual de Cuentos del diario El Nacional.
+    - Como historiador ha escrito «La Revolución Libertadora» (1990) y «Golpe de Estado. Venezuela 1945-1948» (1994). Es profesor de Historia en la Universidad Metropolitana de Caracas, y por encargo de Monte Ávila Editores se ocupó de la edición y revisión de obras de Arturo Uslar Pietri.
+    - El ensayo es quizá su territorio más propio. De «Camino de humores» (1998) y «Lecturas y deslecturas» (2009) a «¿Es posible leer La montaña mágica en nuestros días?» (2020), prologado por Javier Gomá, y «La motocicleta de Kafka y otros ensayos» (2025), su prosa conversa con Borges y Camus, con Hemingway y Durrell, con Thomas Mann y Kafka. «Los cochinos voladores» (2025) lleva esa misma curiosidad a la mesa y la sobremesa.
+    - Columnista durante décadas en la prensa venezolana e hispanoamericana, ha publicado en El Universal, El Diario de Caracas, El Nacional, ViceVersa Magazine y Prodavinci, y escribe habitualmente en la revista española Zenda. Ha presidido la Asociación Cultural Humboldt, forma parte del patronato del Centro Venezolano Americano, donde concibió y dirigió el ciclo «Conferencias americanas», y ha formado parte de la directiva del Capítulo Venezolano del Club de Roma.
+  en:
+    - Karl Krispin was born in Caracas in 1960. He was educated at the Colegio Humboldt, the city's German school, and at the Colegio San Pablo-CEU in Madrid, a double root, Germanic and Hispanic, that runs through all his work. He graduated from the School of Letters of the Universidad Católica Andrés Bello, earned a master's degree in Political Science at Tulane University in New Orleans, and pursued doctoral studies in History at the UCAB.
+    - His first novel, «Viernes a eso de las nueve» (Friday at Around Nine), appeared in 1992. It was followed by «Con la urbe al cuello» (Up to the Neck in the City; Alfaguara, 2005), «La advertencia del ciudadano Norton» (Citizen Norton's Warning, 2010) and «Ve a comprar cigarrillos y desaparece» (Go Buy Cigarettes and Disappear; Hypermedia, 2020), in which present-day Venezuela forms the backdrop to the intimate life of a couple. He also practises the very short story, with «Ciento breve» (2004) and «200 breves» (2015), and in 1997 he received a Special Mention in the Annual Short Story Competition of the newspaper El Nacional.
+    - As a historian he has written «La Revolución Libertadora» (1990) and «Golpe de Estado. Venezuela 1945-1948» (Coup d'État. Venezuela 1945-1948, 1994). He teaches History at the Universidad Metropolitana in Caracas and, commissioned by Monte Ávila Editores, edited and revised works by Arturo Uslar Pietri.
+    - The essay is perhaps his truest territory. From «Camino de humores» (1998) and «Lecturas y deslecturas» (Readings and Unreadings, 2009) to «Is It Possible to Read The Magic Mountain Today?» (2020), with a foreword by Javier Gomá, and «Kafka's Motorcycle and Other Essays» (2025), his prose converses with Borges and Camus, Hemingway and Durrell, Thomas Mann and Kafka. «Los cochinos voladores» (The Flying Pigs, 2025) brings the same curiosity to the table and the conversation that follows.
+    - A columnist in the Venezuelan and Hispanic press for decades, he has written for El Universal, El Diario de Caracas, El Nacional, ViceVersa Magazine and Prodavinci, and contributes regularly to the Spanish literary magazine Zenda. He has presided over the Asociación Cultural Humboldt, sits on the board of the Centro Venezolano Americano, where he conceived and directed the lecture series «Conferencias americanas», and has served on the board of the Venezuelan Chapter of the Club of Rome.
+  de:
+    - Karl Krispin wurde 1960 in Caracas geboren. Er besuchte das Colegio Humboldt, die Deutsche Schule von Caracas, sowie das Colegio San Pablo-CEU in Madrid, eine doppelte, deutsche und hispanische Wurzel, die sein ganzes Werk durchzieht. Er studierte Literaturwissenschaft an der Universidad Católica Andrés Bello, erwarb einen Master in Politikwissenschaft an der Tulane University in New Orleans und absolvierte ein Promotionsstudium in Geschichte an der UCAB.
+    - Sein erster Roman, «Viernes a eso de las nueve» (Freitag gegen neun), erschien 1992. Es folgten «Con la urbe al cuello» (Die Stadt bis zum Hals; Alfaguara, 2005), «La advertencia del ciudadano Norton» (Die Warnung des Bürgers Norton, 2010) und «Ve a comprar cigarrillos y desaparece» (Geh Zigaretten kaufen und verschwinde; Hypermedia, 2020), in dem das heutige Venezuela den Hintergrund für das Innenleben eines Paares bildet. Er pflegt auch die Kürzestgeschichte, mit «Ciento breve» (2004) und «200 breves» (2015), und erhielt 1997 eine Sondererwähnung beim jährlichen Erzählwettbewerb der Zeitung El Nacional.
+    - Als Historiker schrieb er «La Revolución Libertadora» (1990) und «Golpe de Estado. Venezuela 1945-1948» (Staatsstreich. Venezuela 1945-1948, 1994). Er lehrt Geschichte an der Universidad Metropolitana in Caracas und betreute im Auftrag von Monte Ávila Editores die Edition und Durchsicht von Werken Arturo Uslar Pietris.
+    - Der Essay ist vielleicht sein eigentliches Terrain. Von «Camino de humores» (1998) und «Lecturas y deslecturas» (Lesen und Verlesen, 2009) bis zu «Kann man heute noch den Zauberberg lesen?» (2020), mit einem Vorwort von Javier Gomá, und «Kafkas Motorrad und andere Essays» (2025) führt seine Prosa ein Gespräch mit Borges und Camus, mit Hemingway und Durrell, mit Thomas Mann und Kafka. «Los cochinos voladores» (Die fliegenden Schweine, 2025) trägt dieselbe Neugier an die Tafel und ins Tischgespräch.
+    - Seit Jahrzehnten Kolumnist der venezolanischen und hispanischen Presse, schrieb er für El Universal, El Diario de Caracas, El Nacional, ViceVersa Magazine und Prodavinci und ist regelmäßiger Autor der spanischen Literaturzeitschrift Zenda. Er war Präsident der Asociación Cultural Humboldt, gehört dem Kuratorium des Centro Venezolano Americano an, wo er die Vortragsreihe «Conferencias americanas» konzipierte und leitete, und war im Vorstand des Venezolanischen Kapitels des Club of Rome tätig.
+
+# Cronología (año: texto en tres idiomas). Añade filas cuando haya novedades.
+cronologia:
+  - anio: 1960
+    es: Nace en Caracas.
+    en: Born in Caracas.
+    de: Geboren in Caracas.
+  - anio: 1990
+    es: Publica «La Revolución Libertadora», su primer estudio histórico.
+    en: Publishes «La Revolución Libertadora», his first historical study.
+    de: Veröffentlicht «La Revolución Libertadora», seine erste historische Studie.
+  - anio: 1992
+    es: Primera novela, «Viernes a eso de las nueve».
+    en: First novel, «Viernes a eso de las nueve».
+    de: Erster Roman, «Viernes a eso de las nueve».
+  - anio: 1994
+    es: «Golpe de Estado. Venezuela 1945-1948».
+    en: «Golpe de Estado. Venezuela 1945-1948».
+    de: «Golpe de Estado. Venezuela 1945-1948».
+  - anio: 1997
+    es: Mención Especial en el 52 Concurso Anual de Cuentos de El Nacional.
+    en: Special Mention, 52nd Annual Short Story Competition of El Nacional.
+    de: Sondererwähnung beim 52. Erzählwettbewerb von El Nacional.
+  - anio: 2005
+    es: «Con la urbe al cuello» (Alfaguara) y «Alemania y Venezuela. 20 testimonios».
+    en: «Con la urbe al cuello» (Alfaguara) and «Alemania y Venezuela. 20 testimonios».
+    de: «Con la urbe al cuello» (Alfaguara) und «Alemania y Venezuela. 20 testimonios».
+  - anio: 2009
+    es: «Lecturas y deslecturas». Preside la Asociación Cultural Humboldt (2009-2011).
+    en: «Lecturas y deslecturas». President of the Asociación Cultural Humboldt (2009-2011).
+    de: «Lecturas y deslecturas». Präsident der Asociación Cultural Humboldt (2009-2011).
+  - anio: 2010
+    es: «La advertencia del ciudadano Norton».
+    en: «La advertencia del ciudadano Norton».
+    de: «La advertencia del ciudadano Norton».
+  - anio: 2020
+    es: «Ve a comprar cigarrillos y desaparece» y «¿Es posible leer La montaña mágica en nuestros días?».
+    en: «Ve a comprar cigarrillos y desaparece» and «¿Es posible leer La montaña mágica en nuestros días?».
+    de: «Ve a comprar cigarrillos y desaparece» und «¿Es posible leer La montaña mágica en nuestros días?».
+  - anio: 2021
+    es: Concibe y dirige el ciclo «Conferencias americanas» en el Centro Venezolano Americano.
+    en: Conceives and directs the «Conferencias americanas» lecture series at the Centro Venezolano Americano.
+    de: Konzipiert und leitet die Vortragsreihe «Conferencias americanas» am Centro Venezolano Americano.
+  - anio: 2025
+    es: «La motocicleta de Kafka y otros ensayos» y «Los cochinos voladores».
+    en: «La motocicleta de Kafka y otros ensayos» and «Los cochinos voladores».
+    de: «La motocicleta de Kafka y otros ensayos» und «Los cochinos voladores».
+
+redes:
+  - nombre: X
+    url: https://x.com/kkrispin
+  - nombre: Instagram
+    url: https://www.instagram.com/karlkrispin/
+  - nombre: Zenda
+    url: https://www.zendalibros.com/author/karlkrispin/
+
+contacto:
+  # Correo para prensa y editores. Déjalo vacío hasta que Karl decida cuál publicar.
+  email:
+  editorial: Luis Felipe Capriles Editor

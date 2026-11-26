@@ -1,0 +1,73 @@
+# TEXTOS FIJOS DE LA INTERFAZ (menú, títulos de sección) en los tres idiomas.
+dominio: https://karlkrispin.com
+
+idiomas:
+  es: { nombre: Español, corto: ES, raiz: "" }
+  en: { nombre: English, corto: EN, raiz: en }
+  de: { nombre: Deutsch, corto: DE, raiz: de }
+
+# Páginas: clave interna -> ruta en cada idioma y título del menú
+paginas:
+  inicio:     { es: [ "", Inicio ],            en: [ "", Home ],              de: [ "", Start ] }
+  biografia:  { es: [ biografia, Biografía ],  en: [ biography, Biography ],  de: [ biographie, Biographie ] }
+  obra:       { es: [ obra, Obra ],            en: [ books, Books ],          de: [ werk, Werk ] }
+  textos:     { es: [ textos, Textos ],        en: [ writings, Writings ],    de: [ texte, Texte ] }
+  prensa:     { es: [ prensa, Prensa ],        en: [ press, Press ],          de: [ presse, Presse ] }
+  galeria:    { es: [ galeria, Galería ],      en: [ gallery, Gallery ],      de: [ galerie, Galerie ] }
+  contacto:   { es: [ contacto, Contacto ],    en: [ contact, Contact ],      de: [ kontakt, Kontakt ] }
+
+t:
+  descripcion:
+    es: Sitio oficial de Karl Krispin, narrador, ensayista e historiador venezolano.
+    en: Official website of Karl Krispin, Venezuelan novelist, essayist and historian.
+    de: Offizielle Website von Karl Krispin, venezolanischer Erzähler, Essayist und Historiker.
+  obra_reciente: { es: Obra reciente, en: Recent books, de: Neuere Bücher }
+  ver_toda_obra: { es: Toda la obra, en: All books, de: Alle Bücher }
+  leer_bio: { es: Leer la biografía, en: Read the biography, de: Zur Biographie }
+  ultimos_textos: { es: Textos recientes, en: Recent writings, de: Neuere Texte }
+  ver_textos: { es: Todos los textos, en: All writings, de: Alle Texte }
+  cronologia: { es: Cronología, en: Chronology, de: Chronologie }
+  leer_original: { es: Leer en la fuente, en: Read at source, de: An der Quelle lesen }
+  leer_aqui: { es: Leer aquí, en: Read here, de: Hier lesen }
+  original_es: { es: "", en: "Original in Spanish", de: "Original auf Spanisch" }
+  aviso_textos:
+    es: Columnas, ensayos y relatos publicados en la prensa. Los enlaces llevan al texto original. Los textos completos y sus traducciones se irán incorporando a este archivo.
+    en: Columns, essays and stories published in the press. Links lead to the original Spanish text. Full texts and their translations will be added to this archive over time.
+    de: Kolumnen, Essays und Erzählungen aus der Presse. Die Links führen zum spanischen Originaltext. Volltexte und Übersetzungen werden nach und nach in dieses Archiv aufgenommen.
+  aviso_prensa:
+    es: Entrevistas, perfiles y reseñas sobre el autor y su obra.
+    en: Interviews, profiles and reviews of the author and his work.
+    de: Interviews, Porträts und Rezensionen über den Autor und sein Werk.
+  aviso_galeria:
+    es: Retratos y momentos de la vida pública del autor. Pronto, nuevas imágenes.
+    en: Portraits and moments from the author's public life. More images coming soon.
+    de: Porträts und Momente aus dem öffentlichen Leben des Autors. Weitere Bilder folgen.
+  aviso_contacto:
+    es: Para prensa, editores, invitaciones y derechos de traducción.
+    en: For press, publishers, invitations and translation rights.
+    de: Für Presse, Verlage, Einladungen und Übersetzungsrechte.
+  editorial: { es: Editorial, en: Publisher, de: Verlag }
+  redes: { es: En la red, en: Online, de: Im Netz }
+  todos: { es: Todos, en: All, de: Alle }
+  traducido: { es: Traducción, en: Translation, de: Übersetzung }
+  volver: { es: Volver a Textos, en: Back to Writings, de: Zurück zu den Texten }
+  sin_fecha: { es: s/f, en: n.d., de: o. J. }
+  por: { es: por, en: by, de: von }
+  foto_pendiente: { es: Fotografía próximamente, en: Photograph coming soon, de: Fotografie folgt }
+  derechos: { es: Todos los derechos reservados., en: All rights reserved., de: Alle Rechte vorbehalten. }
+
+generos:
+  novela:      { es: Novela, en: Novel, de: Roman }
+  ensayo:      { es: Ensayo, en: Essays, de: Essay }
+  historia:    { es: Historia, en: History, de: Geschichte }
+  minicuento:  { es: Minicuento, en: Short fiction, de: Kürzestgeschichten }
+  testimonio:  { es: Testimonios, en: Testimonies, de: Zeugnisse }
+  compilacion: { es: Compilación, en: Edited volume, de: Herausgeberschaft }
+
+tipos_prensa:
+  entrevista:   { es: Entrevista, en: Interview, de: Interview }
+  perfil:       { es: Perfil, en: Profile, de: Porträt }
+  resena:       { es: Reseña, en: Review, de: Rezension }
+  video:        { es: Video, en: Video, de: Video }
+  presentacion: { es: Presentación, en: Book launch, de: Buchvorstellung }
+  nota:         { es: Nota de prensa, en: News, de: Meldung }

@@ -1,0 +1,82 @@
+# PRENSA: entrevistas, perfiles, reseñas y videos SOBRE Karl Krispin
+#   tipo: entrevista | perfil | resena | video | presentacion | nota
+#   titulo: el título original (no se traduce: es de otro autor)
+#   resumen: (opcional) una línea en los tres idiomas
+
+- tipo: perfil
+  fecha: 2025-04-28
+  medio: Letralia
+  titulo: "Karl Krispin y el verbo como razón saliéndosele del pecho"
+  autor: Faitha Nahmens
+  url: https://letralia.com/articulos-y-reportajes/2025/04/28/karl-krispin-verbo/
+
+- tipo: nota
+  fecha: 2025-09-21
+  medio: Correo Cultural
+  titulo: "Presentación de «La motocicleta de Kafka y otros ensayos»"
+  url: https://correocultural.com/2025/09/karl-krispin-celebra-con-el-lector-su-visita-y-devocion-por-estos-territorios-conllevados/
+
+- tipo: video
+  fecha: 2024-10-07
+  medio: Ceteris Paribus (YouTube)
+  titulo: "Brújula Económica #11: Karl Krispin. La literatura como reflejo de la economía"
+  url: https://www.youtube.com/watch?v=pbiErO8Hd9E
+
+- tipo: presentacion
+  fecha: 2023-03-03
+  medio: Prodavinci
+  titulo: "Una literatura no puede prescindir de la historia del país que la ha producido"
+  autor: Edgardo Mondolfi Gudat
+  url: https://prodavinci.com/una-literatura-no-puede-prescindir-de-la-historia-del-pais-que-la-ha-producido/
+  resumen:
+    es: Presentación de «Conferencias americanas».
+    en: Presentation of «Conferencias americanas».
+    de: Vorstellung von «Conferencias americanas».
+
+- tipo: resena
+  fecha: 2021-04-20
+  medio: Hypermedia Magazine
+  titulo: "La ciudad a cuestas de Karl Krispin"
+  autor: Juan Luis Landaeta
+  url: https://hypermediamagazine.com/critica/novela-karl-krispin/
+  resumen:
+    es: Sobre «Ve a comprar cigarrillos y desaparece».
+    en: On «Ve a comprar cigarrillos y desaparece».
+    de: Über «Ve a comprar cigarrillos y desaparece».
+
+- tipo: entrevista
+  fecha: 2021-03-24
+  medio: El Rotativo, Universidad CEU Cardenal Herrera
+  titulo: "El escritor venezolano y Alumni CEU Karl Krispin presenta su nueva obra"
+  url: https://medios.uchceu.es/elrotativo/2021/03/24/alumni-ceu-karl-krispin-nuevo-libro-novela/
+
+- tipo: resena
+  fecha: 2021-01-25
+  medio: Letralia
+  titulo: "¿Es posible leer «La montaña mágica» en nuestros días?"
+  autor: Alberto Hernández
+  url: https://letralia.com/ciudad-letralia/cronicas-del-olvido/2021/01/25/es-posible-karl-krispin/
+
+- tipo: entrevista
+  fecha: 2020-11-08
+  medio: Papel Literario, El Nacional
+  titulo: "Entrevista a Karl Krispin"
+  url: https://www.elnacional.com/papel-literario/2020/11/entrevista-a-karl-krispin/
+
+- tipo: entrevista
+  fecha: 2016-07-03
+  medio: La Patilla
+  titulo: "Karl Krispin responde nueve preguntas para pensar la transición"
+  url: https://lapatilla.com/2016/07/03/karl-krispin-responde-nueve-preguntas-para-pensar-la-transicion/
+
+- tipo: entrevista
+  fecha:
+  medio: Hypermedia Magazine
+  titulo: "Entrevista a Karl Krispin"
+  url: https://hypermediamagazine.com/entrevistas/karl-krispin-venezuela-entrevista/
+
+- tipo: resena
+  fecha:
+  medio: Hypermedia Magazine
+  titulo: "El método Krispin contra la destrucción espiritual"
+  url: https://hypermediamagazine.com/critica/el-metodo-krispin-contra-la-destruccion-espiritual/
