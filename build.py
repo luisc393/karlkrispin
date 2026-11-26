@@ -191,7 +191,7 @@ def pagina(lang, clave, titulo, cuerpo, equivalentes=None, descripcion=None, cla
   <div class="pie__in">
     <p class="pie__marca">Karl Krispin</p>
     <p class="pie__redes">{redes}</p>
-    <p class="pie__legal">© {anio} Karl Krispin. {e(tr(T['derechos'], lang))}</p>
+    <p class="pie__legal">© {anio} Karl Krispin. {e(tr(T['derechos'], lang))}<br>{e(tr(T['credito_web'], lang))} <a href="https://casacapriles.com" rel="noopener">Casa Capriles</a></p>
   </div>
 </footer>
 <script src="/js/sitio.js" defer></script>

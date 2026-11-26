@@ -54,6 +54,7 @@ t:
   sin_fecha: { es: s/f, en: n.d., de: o. J. }
   por: { es: por, en: by, de: von }
   foto_pendiente: { es: Fotografía próximamente, en: Photograph coming soon, de: Fotografie folgt }
+  credito_web: { es: Sitio web por, en: Website by, de: Website von }
   derechos: { es: Todos los derechos reservados., en: All rights reserved., de: Alle Rechte vorbehalten. }
 
 generos:
