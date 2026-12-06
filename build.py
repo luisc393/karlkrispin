@@ -171,6 +171,8 @@ def pagina(lang, clave, titulo, cuerpo, equivalentes=None, descripcion=None, cla
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/estilo.css">
+<!-- Estadísticas de visitas (GoatCounter: sin cookies, sin datos personales) -->
+<script data-goatcounter="https://karlkrispin.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body class="{clase}">
 <a class="saltar" href="#contenido">↓</a>
